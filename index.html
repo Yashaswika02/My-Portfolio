@@ -17,8 +17,8 @@
 }
 
 body{
-    background:linear-gradient(135deg,#0f172a,#1e293b,#0f172a);
-    color:white;
+    background:linear-gradient(135deg,#0b1020,#141b34,#0b1020);
+    color:#f8fafc;
 }
 
 header{
@@ -31,25 +31,25 @@ header{
     justify-content:space-between;
     align-items:center;
     background:rgba(255,255,255,0.05);
-    backdrop-filter:blur(10px);
+    backdrop-filter:blur(15px);
     z-index:1000;
 }
 
 .logo{
     font-size:28px;
     font-weight:700;
-    color:#38bdf8;
+    color:#c084fc;
 }
 
 nav a{
-    color:white;
+    color:#f8fafc;
     text-decoration:none;
     margin-left:25px;
-    transition:.3s;
+    transition:0.3s;
 }
 
 nav a:hover{
-    color:#38bdf8;
+    color:#f472b6;
 }
 
 .hero{
@@ -72,11 +72,11 @@ nav a:hover{
 }
 
 .hero-text span{
-    color:#38bdf8;
+    color:#c084fc;
 }
 
 .hero-text h3{
-    color:#94a3b8;
+    color:#cbd5e1;
     margin:10px 0;
 }
 
@@ -88,28 +88,28 @@ nav a:hover{
 .btn{
     display:inline-block;
     padding:12px 28px;
-    background:#38bdf8;
+    background:linear-gradient(45deg,#c084fc,#f472b6);
     color:white;
     text-decoration:none;
     border-radius:30px;
     margin-top:10px;
-    transition:.3s;
+    transition:0.3s;
 }
 
 .btn:hover{
     transform:translateY(-5px);
-    box-shadow:0 0 20px #38bdf8;
+    box-shadow:0 0 25px rgba(244,114,182,0.6);
 }
 
 .hero-img{
     width:320px;
     height:320px;
     border-radius:50%;
-    background:linear-gradient(45deg,#38bdf8,#0ea5e9);
+    background:linear-gradient(135deg,#c084fc,#f472b6);
     display:flex;
     justify-content:center;
     align-items:center;
-    box-shadow:0 0 40px rgba(56,189,248,0.5);
+    box-shadow:0 0 40px rgba(192,132,252,0.5);
 }
 
 .hero-img img{
@@ -128,11 +128,12 @@ section{
     text-align:center;
     font-size:40px;
     margin-bottom:40px;
-    color:#38bdf8;
+    color:#c084fc;
+    text-shadow:0 0 10px rgba(192,132,252,0.6);
 }
 
 .glass{
-    background:rgba(255,255,255,0.08);
+    background:rgba(255,255,255,0.06);
     backdrop-filter:blur(10px);
     border:1px solid rgba(255,255,255,0.1);
     border-radius:20px;
@@ -150,12 +151,14 @@ section{
     padding:20px;
     border-radius:15px;
     background:rgba(255,255,255,0.05);
-    transition:.3s;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.3s;
 }
 
 .skill:hover{
     transform:translateY(-10px);
-    background:#38bdf8;
+    background:linear-gradient(45deg,#c084fc,#f472b6);
+    color:white;
 }
 
 .projects{
@@ -168,16 +171,17 @@ section{
     padding:25px;
     border-radius:20px;
     background:rgba(255,255,255,0.05);
-    transition:.3s;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.3s;
 }
 
 .project:hover{
     transform:translateY(-10px);
-    box-shadow:0 0 20px rgba(56,189,248,0.5);
+    box-shadow:0 0 25px rgba(192,132,252,0.4);
 }
 
 .project h3{
-    color:#38bdf8;
+    color:#c084fc;
     margin-bottom:10px;
 }
 
@@ -188,16 +192,23 @@ section{
 .contact p{
     margin:15px 0;
     font-size:18px;
+    color:#e2e8f0;
 }
 
 footer{
     text-align:center;
     padding:20px;
     background:rgba(255,255,255,0.05);
+    color:#cbd5e1;
     margin-top:40px;
 }
 
 @media(max-width:768px){
+
+    .hero{
+        text-align:center;
+    }
+
     .hero-text h1{
         font-size:40px;
     }
@@ -210,8 +221,19 @@ footer{
         margin-left:10px;
         font-size:14px;
     }
+
+    .hero-img{
+        width:250px;
+        height:250px;
+    }
+
+    .hero-img img{
+        width:230px;
+        height:230px;
+    }
 }
 </style>
+ 
 </head>
 <body>
 
@@ -322,7 +344,7 @@ footer{
 </section>
 
 <footer>
-    © 2026 Your Name | Final Year ECE Student
+    © 2026 Yashaswika | Final Year ECE Student
 </footer>
 
 </body>
